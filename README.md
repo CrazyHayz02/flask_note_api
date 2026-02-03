@@ -5,18 +5,6 @@ Built using best practices such as the app factory pattern, environment-based co
 
 ---
 
-## Table of Contents
-
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project stricture](#project-structure)
-- [Setup & Installation](#setup--installation)
-- [API Endpoints](#api-endpoints)
-- [Testing](#testing)
-- [Authentication & Security](#authentication-&-security)
-
----
-
 ## 🚀 Features
 
 - User registration and login
