@@ -5,13 +5,25 @@ Built using best practices such as the app factory pattern, environment-based co
 
 ---
 
+## Table of Contents
+
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project stricture](#project-structure)
+- [Setup & Installation](#setup--installation)
+- [API Endpoints](#api-endpoints)
+- [Testing](#testing)
+- [Authentication & Security](#authentication-&-security)
+
+---
+
 ## 🚀 Features
 
 - User registration and login
 - Secure password hashing
 - Session-based authentication (Flask-Login)
 - Create and delete personal notes
-- Authorization checks (users can only access their own notes)
+- Authorisation checks (users can only access their own notes)
 - REST API endpoints for notes
 - Flash messages for login errors
 - Clean, scalable project structure
@@ -94,8 +106,19 @@ python run.py
 
 ### 
 
-Click `notes.ps1` in the `flask-notes-app/`
-OR
+The API will run at `http://127.0.0.1:5000/`
+
+---
+
+## 📚 API Endpoints
+
+| Method | Endpoint    | Description       |
+| ------ | ----------- | ----------------- |
+| GET    | /notes      | List all notes    |
+| GET    | /notes/<id> | Get note by ID    |
+| POST   | /notes      | Create a new note |
+| PUT    | /notes/<id> | Update a note     |
+| DELETE | /notes/<id> | Delete a note     |
 
 ---
 
@@ -117,6 +140,6 @@ OR
    - View a list of their existing notes
    - Delete their own notes
 5. Each note is associated with the authenticated user.
-6. Authorization checks ensure users can only access or delete notes they own.
+6. Authorisation checks ensure users can only access or delete notes they own.
 7. Unauthenticated users are redirected to the login page or blocked from API access.
 
